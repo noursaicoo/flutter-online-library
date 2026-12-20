@@ -1,16 +1,47 @@
-# myapp
+Online Library App
 
-A new Flutter project.
+A mobile application built with Flutter and Dart that provides users with an interactive online library experience.
 
-## Getting Started
+Features
 
-This project is a starting point for a Flutter application.
+- User registration and login.
+- Search for books by name.
+- Display book information, including images, prices, and ratings.
+- API integration for retrieving and submitting data.
+- State management using Provider.
 
-A few resources to get you started if this is your first Flutter project:
+Technologies Used
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter & Dart
+- Provider
+- Dio
+- REST API
+- JSON Parsing
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Project Structure
+
+lib/
+├── models/
+├── providers/
+├── screens/
+├── services/
+└── main.dart
+
+Architecture
+
+The application separates UI screens, data models, state management, and API services into dedicated folders.
+
+Getting Started
+
+1. Clone the repository.
+2. Install dependencies:
+
+flutter pub get
+
+3. Run the application:
+
+flutter run
+
+Developer
+
+Nour Mohamed
